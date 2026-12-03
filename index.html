@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17140f">
+  <title>Gautam Jha | Market Learning</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1796430658235480');
+  fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1796430658235480&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    *{box-sizing:border-box}
+    body{
+      margin:0;min-height:100svh;padding:16px;display:grid;place-items:center;
+      background:radial-gradient(ellipse at 80% 0%,#40341d,#17140f 62%);
+      color:#f7f3e9;font-family:Arial,Helvetica,sans-serif
+    }
+    .card{
+      width:min(100%,410px);padding:25px 22px;text-align:center;
+      border:1px solid #665538;border-radius:22px;background:#201c15;
+      box-shadow:0 22px 58px #0008
+    }
+    .photo{
+      width:88px;height:88px;margin:0 auto 15px;overflow:hidden;
+      display:grid;place-items:center;border:2px solid #d7b66e;
+      border-radius:50%;background:#342b1c;box-shadow:0 0 20px #d7b66e38
+    }
+    .photo img{width:100%;height:100%;object-fit:cover}
+    .fallback{color:#e6c778;font-size:22px;font-weight:bold}
+    .tag{color:#e6c778;font-size:10px;font-weight:bold;letter-spacing:1.8px}
+    h1{margin:10px 0;font-size:32px}
+    .copy{color:#ddd7c9;font-size:14px;line-height:1.6}
+    .topics{
+      margin:17px 0;padding:12px;border:1px solid #4a3e29;
+      border-radius:12px;color:#e6dfd1;font-size:13px;line-height:1.6
+    }
+    .cta{
+      display:block;padding:15px 10px;border-radius:12px;
+      background:linear-gradient(100deg,#f0d38d,#d9b45f);
+      color:#211d15;text-decoration:none;font-size:14px;font-weight:800
+    }
+    .timer,.disclaimer{color:#bdb5a5;font-size:10px;line-height:1.55}
+    .timer{margin:12px 0 0}
+    .disclaimer{margin:14px 0 0}
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="photo">
+      <span class="fallback" id="fallback">GJ</span>
+      <img src="https://github.com/manishbhai8329-hue/GAUTAMMAGE/releases/download/tl/gautam.jpg" alt="Gautam Jha"
+           onload="document.getElementById('fallback').style.display='none'"
+           onerror="this.style.display='none'">
+    </div>
+
+    <div class="tag">MARKET LEARNING</div>
+    <h1>Gautam Jha</h1>
+
+    <p class="copy">
+      Explore stock market basics, chart concepts and financial awareness
+      through educational content.
+    </p>
+
+    <div class="topics">
+      Market concepts · Chart basics · Financial awareness
+    </div>
+
+    <a class="cta"
+       href="https://t.me/+p3qJViE0EP5jYjc9"
+       target="_blank" rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function')fbq('track','Subscribe')">
+      JOIN THE TELEGRAM CHANNEL
+    </a>
+
+    <p class="timer">Opening in <span id="countdown">5</span> seconds</p>
+
+    <p class="disclaimer">
+      Educational content only; not investment advice or a buy/sell
+      recommendation. Securities investments are subject to market risks.
+    </p>
+  </main>
+
+  <script>
+    const telegramLink = 'https://t.me/+p3qJViE0EP5jYjc9';
+    let secondsLeft = 5;
+    const countdown = document.getElementById('countdown');
+
+    const redirectTimer = setInterval(() => {
+      secondsLeft--;
+      countdown.textContent = secondsLeft;
+
+      if (secondsLeft <= 0) {
+        clearInterval(redirectTimer);
+        window.location.href = telegramLink;
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
